@@ -1,0 +1,10 @@
+[project]
+name = "news-producer"
+version = "0.1.0"
+description = "News aggregator producer for Kafka"
+requires-python = ">=3.12"
+dependencies = [
+    "feedparser>=6.0.10",
+    "confluent-kafka>=2.3.0",
+]
+
