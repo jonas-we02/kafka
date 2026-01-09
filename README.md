@@ -1,6 +1,6 @@
 # Real-time News Aggregator with Kafka
 
-A real-time news aggregator using Apache Kafka, polling RSS feeds from Tagesschau, Spiegel, and Heise.
+A real-time news aggregator using Apache Kafka, polling RSS feeds from Tagesschau, etc.
 
 ## Quick Start
 
